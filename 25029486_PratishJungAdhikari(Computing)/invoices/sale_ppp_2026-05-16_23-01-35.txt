@@ -1,0 +1,7 @@
+====== Invoice ======
+Name: ppp
+Date: 2026-05-16_23-01-35
+
+Cetirizine 10mg x-1 (tablet) = NPR. -4 | discount:0
+
+Total: NPR.-4

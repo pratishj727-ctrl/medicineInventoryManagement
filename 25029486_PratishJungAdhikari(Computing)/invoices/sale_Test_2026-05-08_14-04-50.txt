@@ -1,0 +1,7 @@
+====== Invoice ======
+Name: Test
+Date: 2026-05-08_14-04-50
+
+Cetirizine 10mg x5 (tablet) = NPR. 20 | discount:0
+
+Total: NPR.20
